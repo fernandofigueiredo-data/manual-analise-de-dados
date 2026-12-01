@@ -6,6 +6,12 @@
 
 ![Página inicial do manual no tema escuro: trilha de 7 módulos, 58 páginas, 289 blocos de código e 98 gráficos](docs/capturas/inicio-1440-escuro.png)
 
+## In English
+
+A Portuguese-language reference manual for data analysis, following the real order of a project: import, inspect, clean, describe, explore, test, model and communicate. All code runs when the site is built (7 modules, 58 pages), and an automated check confirms that every source snippet appears on the site.
+
+**Case study (ANAC open data):** 2.75 million flights and 238 thousand complaints. In a carrier × month panel with fixed effects, each extra percentage point of cancelled flights goes with 7.0 more complaints per 100,000 passengers (95% CI 3.0 to 11.0), while short delays weigh little. The case uses a star schema in DuckDB, a documented fix for a real defect in the source data, and recommendations for an operations director and for the regulator.
+
 ## O problema
 
 Quem trabalha com dados em português costuma achar o material espalhado: um tutorial de pandas aqui, um guia de gráficos ali, um template de relatório em outro lugar. Quase sempre o código aparece sem a saída, e nada ajuda a decidir qual modelo usar. Na prática, cada projeto novo começa reconstruindo a mesma base.
